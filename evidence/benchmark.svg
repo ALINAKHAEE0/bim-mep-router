@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="352" viewBox="0 0 920 352">
+<rect width="100%" height="100%" fill="#f1f5f8"/>
+<g font-family="sans-serif" font-size="16" fill="#163249">
+<text x="26" y="34" font-weight="bold">Median solve time in ms</text>
+<text x="26" y="59" font-size="14">Three runs per case on Apple M5. Timings exclude IFC export. The sealed room has no feasible path.</text>
+<text x="772" y="91">States</text>
+<text x="26" y="119">0.5 m grid</text>
+<rect x="208" y="102" width="10.77448184295288" height="22" fill="#037a77"/>
+<text x="229.77448184295287" y="119">0.43</text>
+<text x="772" y="119">130</text>
+<text x="26" y="159">0.25 m grid</text>
+<rect x="208" y="142" width="53.87761242858445" height="22" fill="#037a77"/>
+<text x="272.8776124285844" y="159">2.14</text>
+<text x="772" y="159">782</text>
+<text x="26" y="199">0.125 m grid</text>
+<rect x="208" y="182" width="233.1938242106169" height="22" fill="#037a77"/>
+<text x="452.19382421061687" y="199">9.28</text>
+<text x="772" y="199">3,786</text>
+<text x="26" y="239">Wider obstacles</text>
+<rect x="208" y="222" width="124.93906915542891" height="22" fill="#037a77"/>
+<text x="343.9390691554289" y="239">4.97</text>
+<text x="772" y="239">2,154</text>
+<text x="26" y="279">Four pipes</text>
+<rect x="208" y="262" width="175.3836880101809" height="22" fill="#037a77"/>
+<text x="394.3836880101809" y="279">6.98</text>
+<text x="772" y="279">2,801</text>
+<text x="26" y="319">Sealed room</text>
+<rect x="208" y="302" width="445.0" height="22" fill="#b3523f"/>
+<text x="664.0" y="319">17.70</text>
+<text x="772" y="319">8,837</text>
+</g></svg>

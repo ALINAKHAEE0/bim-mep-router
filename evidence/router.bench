@@ -1,5 +1,5 @@
-Scenario                               | Routed  | Nodes    | Time (ms) 
+Scenario                               | Routed  | Nodes    | Time (ms)
 ----------------------------------------------------------------------------
-Baseline (10x8x3.5m, step=0.25m)       | 3/3     | 10686    | 1383.5    
-Larger Zone (15x12x4.0m, step=0.25m)   | 3/3     | 20300    | 2665.3    
-Finest Grid (10x8x3.5m, step=0.20m)    | 3/3     | 16813    | 2222.0    
+Baseline (10x8x3.5m, step=0.25m)       | 3/3     | 10686    | 1383.5
+Larger Zone (15x12x4.0m, step=0.25m)   | 3/3     | 20300    | 2665.3
+Finest Grid (10x8x3.5m, step=0.20m)    | 3/3     | 16813    | 2222.0
