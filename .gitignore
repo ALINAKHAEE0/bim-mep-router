@@ -3,3 +3,13 @@ __pycache__/
 *.pyc
 output/
 .DS_Store
+
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+*.ifc
+*.npy
+*.pt

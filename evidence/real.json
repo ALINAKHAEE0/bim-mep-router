@@ -1,0 +1,58 @@
+{
+  "schema": "IFC4",
+  "origin": [
+    0.5,
+    -2.25,
+    1.4
+  ],
+  "region": [
+    6.0,
+    2.0,
+    2.0
+  ],
+  "considered": 191,
+  "selected": 12,
+  "initial_clashes": 2,
+  "routes": {
+    "Trial": {
+      "status": "ROUTED",
+      "reason": "",
+      "waypoints": [
+        [
+          1.0,
+          0.25,
+          1.0
+        ],
+        [
+          1.0,
+          0.25,
+          0.75
+        ],
+        [
+          1.0,
+          1.375,
+          0.75
+        ],
+        [
+          1.0,
+          1.375,
+          1.0
+        ]
+      ],
+      "length_m": 1.625,
+      "num_bends": 2,
+      "cost_m": 4.625,
+      "nodes_expanded": 496,
+      "clearance_m": 0.06,
+      "validated": true,
+      "timings_ms": {
+        "preparation": 0.44941699889022857,
+        "occupancy": 0.09216699982061982,
+        "search": 1.1979170012637042,
+        "reconstruction": 0.004875000740867108,
+        "validation": 0.14845799887552857
+      },
+      "solve_time_ms": 1.8970839992107358
+    }
+  }
+}
