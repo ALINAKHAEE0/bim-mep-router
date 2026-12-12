@@ -161,3 +161,17 @@ def test_import_crop_and_partial_export(tmp_path):
     assert ios.open(str(path)).by_type("IfcPipeSegment")[0].Name == "A_Seg1"
     cropped = import_region(path, [1, 1, 0], (3, 3, 3))
     assert np.allclose(cropped["obstacles"][0]["max"], [0.5, 0.3, 3])
+
+
+def test_decimal_wall_tangency_and_exact_endpoints():
+    p = pipe("T", [0.3, 1, 1], [2.7, 1, 1])
+    p["radius"] = 0.1
+    r = route_pipe_3d_astar((3, 3, 3), [], [], p, clearance=0.2, step=0.1)
+    assert r["status"] == "ROUTED"
+    assert r["waypoints"] == [p["start"], p["end"]]
+    assert r["length_m"] == pytest.approx(2.4)
+    assert r["num_bends"] == 0
+    assert (
+        route_pipe_3d_astar((3, 3, 3), [], [], p, clearance=0.200001, step=0.1)["status"]
+        == "BOUNDARY_CLEARANCE"
+    )

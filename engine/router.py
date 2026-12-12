@@ -202,8 +202,8 @@ def route_pipe_3d_astar(
             return result("OUT_OF_BOUNDS")
         if np.array_equal(start, end):
             return result("IDENTICAL_ENDPOINTS")
-        if np.any(np.minimum(start, end) < margin) or np.any(
-            np.maximum(start, end) > room - margin
+        if np.any(np.minimum(start, end) < margin - 1e-12) or np.any(
+            np.maximum(start, end) > room - margin + 1e-12
         ):
             return result("BOUNDARY_CLEARANCE")
         scale = Decimal(str(step))
