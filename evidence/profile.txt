@@ -1,0 +1,22 @@
+Scenario                               | Routed  | Nodes    | Time (ms) 
+----------------------------------------------------------------------------
+Baseline (10x8x3.5m, step=0.25m)       | 3/3     | 10686    | 1881.2    
+Larger Zone (15x12x4.0m, step=0.25m)   | 3/3     | 20300    | 3618.2    
+Finest Grid (10x8x3.5m, step=0.20m)    | 3/3     | 16813    | 3078.1    
+         23890249 function calls (23884084 primitive calls) in 8.669 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    174/1    0.001    0.000    8.669    8.669 {built-in method builtins.exec}
+        1    0.000    0.000    8.669    8.669 run_benchmark.py:1(<module>)
+        1    0.007    0.007    8.587    8.587 run_benchmark.py:9(run_scalability_benchmark)
+        9    0.213    0.024    8.580    0.953 router.py:53(route_pipe_3d_astar)
+   276838    0.680    0.000    8.043    0.000 router.py:29(_segment_is_collision_free)
+  2782906    4.669    0.000    7.363    0.000 router.py:25(_ortho_segment_hits_box)
+  3060238    0.528    0.000    2.180    0.000 fromnumeric.py:2586(all)
+  3060238    0.869    0.000    1.652    0.000 fromnumeric.py:86(_wrapreduction_any_all)
+  3060239    0.646    0.000    0.646    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+  3060425    0.410    0.000    0.410    0.000 {built-in method numpy.array}
+   324637    0.074    0.000    0.222    0.000 router.py:58(<lambda>)
+   974016    0.149    0.000    0.149    0.000 {built-in method builtins.round}
