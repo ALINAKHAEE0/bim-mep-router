@@ -1,0 +1,4 @@
+[0.61, 2.5, 2.25] {'status': 'ROUTED', 'waypoints': [[0.5, 2.5, 2.25], [9.5, 2.5, 2.25]], 'length_m': 9.0, 'num_bends': 0, 'nodes_expanded': 37, 'solve_time_ms': 0.39}
+[-1, 2.5, 2.25] {'status': 'ROUTED', 'waypoints': [[0.25, 2.5, 2.25], [9.5, 2.5, 2.25]], 'length_m': 9.25, 'num_bends': 0, 'nodes_expanded': 38, 'solve_time_ms': 0.24}
+[0.25, 2.5, 2.25] {'status': 'ROUTED', 'waypoints': [[0.25, 2.5, 2.25], [9.5, 2.5, 2.25]], 'length_m': 9.25, 'num_bends': 0, 'nodes_expanded': 38, 'solve_time_ms': 0.22}
+[9.5, 2.5, 2.25] {'status': 'ROUTED', 'waypoints': [[9.5, 2.5, 2.25], [9.5, 2.5, 2.25]], 'length_m': 0.0, 'num_bends': 0, 'nodes_expanded': 1, 'solve_time_ms': 0.04}

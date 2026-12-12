@@ -1,0 +1,1047 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.16",
+  "cases": {
+    "control": {
+      "settings": {},
+      "peak_traced_solve_bytes": 544968,
+      "runs": [
+        {
+          "solve_ms": 2.3332919990934897,
+          "ifc_with_check_ms": 896.2450409999292,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06433300222852267,
+            "occupancy": 0.02224999843747355,
+            "search": 2.129667002009228,
+            "reconstruction": 0.006625003152294084,
+            "validation": 0.05958400288363919
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 782,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 2.1303330031514633,
+          "ifc_with_check_ms": 847.0506249977916,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.060375001339707524,
+            "occupancy": 0.020749997929669917,
+            "search": 1.9488339967210777,
+            "reconstruction": 0.0047909998102113605,
+            "validation": 0.05045800207881257
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 782,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 2.143541998520959,
+          "ifc_with_check_ms": 744.7131250009988,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06025000038789585,
+            "occupancy": 0.02037499871221371,
+            "search": 1.9507079996401444,
+            "reconstruction": 0.004833000275539234,
+            "validation": 0.0503330011270009
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 782,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        }
+      ]
+    },
+    "fine": {
+      "settings": {
+        "step": 0.125
+      },
+      "peak_traced_solve_bytes": 2969168,
+      "runs": [
+        {
+          "solve_ms": 9.250708000763552,
+          "ifc_with_check_ms": 825.3686669995659,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.05283399877953343,
+            "occupancy": 0.025958001060644165,
+            "search": 8.879749999323394,
+            "reconstruction": 0.0077500008046627045,
+            "validation": 0.07220900079119019
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 3786,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 9.27770800262806,
+          "ifc_with_check_ms": 811.3067919985042,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06020900036673993,
+            "occupancy": 0.02350000067963265,
+            "search": 8.900417000404559,
+            "reconstruction": 0.009457999112783,
+            "validation": 0.08145799802150577
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 3786,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 9.387290996528463,
+          "ifc_with_check_ms": 851.998417001596,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06179199772304855,
+            "occupancy": 0.024333003239007667,
+            "search": 9.042499998031417,
+            "reconstruction": 0.006791997293476015,
+            "validation": 0.05437499930849299
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 3786,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        }
+      ]
+    },
+    "coarse": {
+      "settings": {
+        "step": 0.5
+      },
+      "peak_traced_solve_bytes": 65608,
+      "runs": [
+        {
+          "solve_ms": 0.3970829966419842,
+          "ifc_with_check_ms": 844.991084002686,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06416700125555508,
+            "occupancy": 0.021790998289361596,
+            "search": 0.2528329969209153,
+            "reconstruction": 0.0028329995984677225,
+            "validation": 0.044291002268437296
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 130,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 0.42866699732257985,
+          "ifc_with_check_ms": 827.1111670001119,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06033300087437965,
+            "occupancy": 0.01995799902942963,
+            "search": 0.28287500026635826,
+            "reconstruction": 0.0035419980122242123,
+            "validation": 0.04954200267093256
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 130,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 0.43133299914188683,
+          "ifc_with_check_ms": 772.28954200109,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06104099884396419,
+            "occupancy": 0.020209001377224922,
+            "search": 0.28458299857447855,
+            "reconstruction": 0.0038340003811754286,
+            "validation": 0.04891700154985301
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 130,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        }
+      ]
+    },
+    "count 5": {
+      "settings": {},
+      "peak_traced_solve_bytes": 457120,
+      "runs": [
+        {
+          "solve_ms": 1.6572919994359836,
+          "ifc_with_check_ms": 818.5547920002136,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.04683299994212575,
+            "occupancy": 0.03162500070175156,
+            "search": 1.4722500018251594,
+            "reconstruction": 0.003625002136686817,
+            "validation": 0.06904200199642219
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 562,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 1.6066669995780103,
+          "ifc_with_check_ms": 895.5764999991516,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06954200216569006,
+            "occupancy": 0.0362920000043232,
+            "search": 1.3622500009660143,
+            "reconstruction": 0.005582998710451648,
+            "validation": 0.08974999946076423
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 562,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 1.6812080029922072,
+          "ifc_with_check_ms": 800.0928749970626,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06829099947935902,
+            "occupancy": 0.03579199983505532,
+            "search": 1.4530420012306422,
+            "reconstruction": 0.005875001079402864,
+            "validation": 0.08329199772560969
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 562,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        }
+      ]
+    },
+    "dense": {
+      "settings": {},
+      "peak_traced_solve_bytes": 1230792,
+      "runs": [
+        {
+          "solve_ms": 4.893625002296176,
+          "ifc_with_check_ms": 851.0039579996374,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.052458999562077224,
+            "occupancy": 0.01933299790835008,
+            "search": 4.679083998780698,
+            "reconstruction": 0.004666999302571639,
+            "validation": 0.048083998990477994
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 2154,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 7.5,
+            "num_bends": 2,
+            "cost_m": 10.5
+          }
+        },
+        {
+          "solve_ms": 4.97075000021141,
+          "ifc_with_check_ms": 867.1281249989988,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06466699778684415,
+            "occupancy": 0.020375002350192517,
+            "search": 4.731166998681147,
+            "reconstruction": 0.0056249991757795215,
+            "validation": 0.05254200004856102
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 2154,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 7.5,
+            "num_bends": 2,
+            "cost_m": 10.5
+          }
+        },
+        {
+          "solve_ms": 5.039667001256021,
+          "ifc_with_check_ms": 765.0478750001639,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06487499922513962,
+            "occupancy": 0.02112500078510493,
+            "search": 4.799125003046356,
+            "reconstruction": 0.005917001544730738,
+            "validation": 0.05325000165612437
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 2154,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 7.5,
+            "num_bends": 2,
+            "cost_m": 10.5
+          }
+        }
+      ]
+    },
+    "systems 4": {
+      "settings": {},
+      "peak_traced_solve_bytes": 557792,
+      "runs": [
+        {
+          "solve_ms": 6.8388340005185455,
+          "ifc_with_check_ms": 818.5934579996683,
+          "segments": 12,
+          "stage_ms": {
+            "preparation": 0.17508300152258016,
+            "occupancy": 0.16145900372066535,
+            "search": 6.042958000762155,
+            "reconstruction": 0.012124997738283128,
+            "validation": 0.2894159988500178
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED",
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 2801,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 4,
+          "valid_only": {
+            "length_m": 24.0,
+            "num_bends": 8,
+            "cost_m": 36.0
+          }
+        },
+        {
+          "solve_ms": 6.977708999329479,
+          "ifc_with_check_ms": 856.0823750012787,
+          "segments": 12,
+          "stage_ms": {
+            "preparation": 0.20220800433889963,
+            "occupancy": 0.17220799782080576,
+            "search": 6.11104200288537,
+            "reconstruction": 0.015417004760820419,
+            "validation": 0.32291699972120114
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED",
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 2801,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 4,
+          "valid_only": {
+            "length_m": 24.0,
+            "num_bends": 8,
+            "cost_m": 36.0
+          }
+        },
+        {
+          "solve_ms": 7.277917000465095,
+          "ifc_with_check_ms": 781.5227920000325,
+          "segments": 12,
+          "stage_ms": {
+            "preparation": 0.18995699792867526,
+            "occupancy": 0.1599589995748829,
+            "search": 6.460500000684988,
+            "reconstruction": 0.013583998224930838,
+            "validation": 0.2962509970529936
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED",
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 2801,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 4,
+          "valid_only": {
+            "length_m": 24.0,
+            "num_bends": 8,
+            "cost_m": 36.0
+          }
+        }
+      ]
+    },
+    "volume 4x": {
+      "settings": {},
+      "peak_traced_solve_bytes": 605376,
+      "runs": [
+        {
+          "solve_ms": 1.9466659978206735,
+          "ifc_with_check_ms": 898.689417001151,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.04216700108372606,
+            "occupancy": 0.019707997125806287,
+            "search": 1.79191699862713,
+            "reconstruction": 0.0035000011848751456,
+            "validation": 0.04400000034365803
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 786,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 2.226249998784624,
+          "ifc_with_check_ms": 855.6262080019224,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06429199856938794,
+            "occupancy": 0.024208002287195995,
+            "search": 2.0287080005800817,
+            "reconstruction": 0.005582998710451648,
+            "validation": 0.055791999329812825
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 786,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        },
+        {
+          "solve_ms": 2.2140829969430342,
+          "ifc_with_check_ms": 800.0875420002558,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06566700176335871,
+            "occupancy": 0.02529099947423674,
+            "search": 2.0189999995636754,
+            "reconstruction": 0.004916000762023032,
+            "validation": 0.0535830004082527
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 786,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 2,
+            "cost_m": 9.0
+          }
+        }
+      ]
+    },
+    "short": {
+      "settings": {},
+      "peak_traced_solve_bytes": 494600,
+      "runs": [
+        {
+          "solve_ms": 1.7462079995311797,
+          "ifc_with_check_ms": 857.0374170012656,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.05012499968870543,
+            "occupancy": 0.01862499993876554,
+            "search": 1.5757080000184942,
+            "reconstruction": 0.0040000013541430235,
+            "validation": 0.04383300256449729
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 740,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 5.0,
+            "num_bends": 2,
+            "cost_m": 8.0
+          }
+        },
+        {
+          "solve_ms": 2.245916999527253,
+          "ifc_with_check_ms": 869.7366249980405,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.06145799852674827,
+            "occupancy": 0.020874998881481588,
+            "search": 2.0677500033343676,
+            "reconstruction": 0.004749999789055437,
+            "validation": 0.05158299973118119
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 740,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 5.0,
+            "num_bends": 2,
+            "cost_m": 8.0
+          }
+        },
+        {
+          "solve_ms": 2.1298749998095445,
+          "ifc_with_check_ms": 765.4103339991707,
+          "segments": 3,
+          "stage_ms": {
+            "preparation": 0.05816699922434054,
+            "occupancy": 0.019750001229112968,
+            "search": 1.9358749996172264,
+            "reconstruction": 0.004541001544566825,
+            "validation": 0.04949999856762588
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 740,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 5.0,
+            "num_bends": 2,
+            "cost_m": 8.0
+          }
+        }
+      ]
+    },
+    "no penalty": {
+      "settings": {
+        "bend_weight": 0.0
+      },
+      "peak_traced_solve_bytes": 143200,
+      "runs": [
+        {
+          "solve_ms": 0.9726249991217628,
+          "ifc_with_check_ms": 841.0776669988991,
+          "segments": 4,
+          "stage_ms": {
+            "preparation": 0.046458000724669546,
+            "occupancy": 0.017292000848101452,
+            "search": 0.83637500210898,
+            "reconstruction": 0.003791999915847555,
+            "validation": 0.0531250007043127
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 482,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 3,
+            "cost_m": 6.0
+          }
+        },
+        {
+          "solve_ms": 1.0245000012218952,
+          "ifc_with_check_ms": 875.9710830017866,
+          "segments": 4,
+          "stage_ms": {
+            "preparation": 0.06070900053600781,
+            "occupancy": 0.0200829999812413,
+            "search": 0.8640410014777444,
+            "reconstruction": 0.004749999789055437,
+            "validation": 0.0580830019316636
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 482,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 3,
+            "cost_m": 6.0
+          }
+        },
+        {
+          "solve_ms": 1.0742500016931444,
+          "ifc_with_check_ms": 799.9540839991823,
+          "segments": 4,
+          "stage_ms": {
+            "preparation": 0.06308400043053553,
+            "occupancy": 0.021040999854449183,
+            "search": 0.9089579980354756,
+            "reconstruction": 0.004707999323727563,
+            "validation": 0.06041699816705659
+          },
+          "statuses": [
+            "ROUTED"
+          ],
+          "expanded": 482,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 6.0,
+            "num_bends": 3,
+            "cost_m": 6.0
+          }
+        }
+      ]
+    },
+    "sealed": {
+      "settings": {},
+      "peak_traced_solve_bytes": 2202008,
+      "runs": [
+        {
+          "solve_ms": 17.645208001340507,
+          "ifc_with_check_ms": 833.8356669992208,
+          "segments": 0,
+          "stage_ms": {
+            "preparation": 0.049749996833270416,
+            "occupancy": 0.023542001144960523,
+            "search": 17.35091600130545,
+            "reconstruction": 0.0,
+            "validation": 0.0
+          },
+          "statuses": [
+            "NO_PATH"
+          ],
+          "expanded": 8837,
+          "success": 0.0,
+          "validation_success": 0.0,
+          "validation_attempts": 0,
+          "valid_only": {
+            "length_m": null,
+            "num_bends": null,
+            "cost_m": null
+          }
+        },
+        {
+          "solve_ms": 18.1779579979775,
+          "ifc_with_check_ms": 848.818583002867,
+          "segments": 0,
+          "stage_ms": {
+            "preparation": 0.0747500016586855,
+            "occupancy": 0.026749999960884452,
+            "search": 17.85583300079452,
+            "reconstruction": 0.0,
+            "validation": 0.0
+          },
+          "statuses": [
+            "NO_PATH"
+          ],
+          "expanded": 8837,
+          "success": 0.0,
+          "validation_success": 0.0,
+          "validation_attempts": 0,
+          "valid_only": {
+            "length_m": null,
+            "num_bends": null,
+            "cost_m": null
+          }
+        },
+        {
+          "solve_ms": 17.704500001855195,
+          "ifc_with_check_ms": 834.9258749985893,
+          "segments": 0,
+          "stage_ms": {
+            "preparation": 0.0628749985480681,
+            "occupancy": 0.025749999622348696,
+            "search": 17.398749998392304,
+            "reconstruction": 0.0,
+            "validation": 0.0
+          },
+          "statuses": [
+            "NO_PATH"
+          ],
+          "expanded": 8837,
+          "success": 0.0,
+          "validation_success": 0.0,
+          "validation_attempts": 0,
+          "valid_only": {
+            "length_m": null,
+            "num_bends": null,
+            "cost_m": null
+          }
+        }
+      ]
+    },
+    "A then B": {
+      "settings": {},
+      "peak_traced_solve_bytes": 31720,
+      "runs": [
+        {
+          "solve_ms": 0.22195899873622693,
+          "ifc_with_check_ms": 848.4690410004987,
+          "segments": 1,
+          "stage_ms": {
+            "preparation": 0.11674999768729322,
+            "occupancy": 0.017042002582456917,
+            "search": 0.05295799928717315,
+            "reconstruction": 0.004541998350759968,
+            "validation": 0.01945799886016175
+          },
+          "statuses": [
+            "ROUTED",
+            "BLOCKED_ENDPOINT"
+          ],
+          "expanded": 21,
+          "success": 0.5,
+          "validation_success": 0.5,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 5.0,
+            "num_bends": 0,
+            "cost_m": 5.0
+          }
+        },
+        {
+          "solve_ms": 0.19949999841628596,
+          "ifc_with_check_ms": 754.5704170006502,
+          "segments": 1,
+          "stage_ms": {
+            "preparation": 0.088541997683933,
+            "occupancy": 0.01604200224392116,
+            "search": 0.06104199928813614,
+            "reconstruction": 0.003916000423487276,
+            "validation": 0.018791000911733136
+          },
+          "statuses": [
+            "ROUTED",
+            "BLOCKED_ENDPOINT"
+          ],
+          "expanded": 21,
+          "success": 0.5,
+          "validation_success": 0.5,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 5.0,
+            "num_bends": 0,
+            "cost_m": 5.0
+          }
+        },
+        {
+          "solve_ms": 0.1998329971684143,
+          "ifc_with_check_ms": 837.1844590001274,
+          "segments": 1,
+          "stage_ms": {
+            "preparation": 0.08645799971418455,
+            "occupancy": 0.01633300053072162,
+            "search": 0.06312500045169145,
+            "reconstruction": 0.0038340003811754286,
+            "validation": 0.018874998204410076
+          },
+          "statuses": [
+            "ROUTED",
+            "BLOCKED_ENDPOINT"
+          ],
+          "expanded": 21,
+          "success": 0.5,
+          "validation_success": 0.5,
+          "validation_attempts": 1,
+          "valid_only": {
+            "length_m": 5.0,
+            "num_bends": 0,
+            "cost_m": 5.0
+          }
+        }
+      ]
+    },
+    "B then A": {
+      "settings": {},
+      "peak_traced_solve_bytes": 524156,
+      "runs": [
+        {
+          "solve_ms": 1.6165410015673842,
+          "ifc_with_check_ms": 858.4028749974095,
+          "segments": 4,
+          "stage_ms": {
+            "preparation": 0.05587499981629662,
+            "occupancy": 0.012125001376261935,
+            "search": 1.4487920016108546,
+            "reconstruction": 0.0049579975893720984,
+            "validation": 0.050291000661673024
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 633,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 2,
+          "valid_only": {
+            "length_m": 7.0,
+            "num_bends": 2,
+            "cost_m": 10.0
+          }
+        },
+        {
+          "solve_ms": 1.6774169998825528,
+          "ifc_with_check_ms": 762.6611670020793,
+          "segments": 4,
+          "stage_ms": {
+            "preparation": 0.09679199865786359,
+            "occupancy": 0.01645800148253329,
+            "search": 1.4556249989254866,
+            "reconstruction": 0.006417001713998616,
+            "validation": 0.05645900091622025
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 633,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 2,
+          "valid_only": {
+            "length_m": 7.0,
+            "num_bends": 2,
+            "cost_m": 10.0
+          }
+        },
+        {
+          "solve_ms": 1.6985420006676577,
+          "ifc_with_check_ms": 818.0312080003205,
+          "segments": 4,
+          "stage_ms": {
+            "preparation": 0.0865420006448403,
+            "occupancy": 0.016707999748177826,
+            "search": 1.467582998884609,
+            "reconstruction": 0.006666999979643151,
+            "validation": 0.05595800030278042
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 633,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 2,
+          "valid_only": {
+            "length_m": 7.0,
+            "num_bends": 2,
+            "cost_m": 10.0
+          }
+        }
+      ]
+    },
+    "demo": {
+      "settings": {},
+      "peak_traced_solve_bytes": 4647740,
+      "runs": [
+        {
+          "solve_ms": 23.826749998988817,
+          "ifc_with_check_ms": 864.3370419995335,
+          "segments": 11,
+          "stage_ms": {
+            "preparation": 0.21479099814314395,
+            "occupancy": 0.2222500006610062,
+            "search": 22.43987399924663,
+            "reconstruction": 0.021209001715760678,
+            "validation": 0.43008300053770654
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 9427,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 3,
+          "valid_only": {
+            "length_m": 29.0,
+            "num_bends": 8,
+            "cost_m": 41.0
+          }
+        },
+        {
+          "solve_ms": 22.234750002098735,
+          "ifc_with_check_ms": 843.4575829996902,
+          "segments": 11,
+          "stage_ms": {
+            "preparation": 0.18945800184155814,
+            "occupancy": 0.21120900055393577,
+            "search": 20.93458299714257,
+            "reconstruction": 0.01654200241318904,
+            "validation": 0.4184580029686913
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 9427,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 3,
+          "valid_only": {
+            "length_m": 29.0,
+            "num_bends": 8,
+            "cost_m": 41.0
+          }
+        },
+        {
+          "solve_ms": 22.290333999990253,
+          "ifc_with_check_ms": 844.3053330011026,
+          "segments": 11,
+          "stage_ms": {
+            "preparation": 0.19758300186367705,
+            "occupancy": 0.21354099953896366,
+            "search": 20.972040998458397,
+            "reconstruction": 0.01750100273056887,
+            "validation": 0.4277079970052
+          },
+          "statuses": [
+            "ROUTED",
+            "ROUTED",
+            "ROUTED"
+          ],
+          "expanded": 9427,
+          "success": 1.0,
+          "validation_success": 1.0,
+          "validation_attempts": 3,
+          "valid_only": {
+            "length_m": 29.0,
+            "num_bends": 8,
+            "cost_m": 41.0
+          }
+        }
+      ]
+    }
+  }
+}
